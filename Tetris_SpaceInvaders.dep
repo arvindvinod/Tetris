@@ -1,0 +1,67 @@
+Dependencies for Project 'Tetris', Target 'SpaceInvaders': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (.\startup.s)(0x56D7222A)(--cpu Cortex-M4 -g --apcs=interwork -I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123--pd "__UVISION_VERSION SETA 534" --pd "_RTE_ SETA 1" --pd "TM4C123GH6PM SETA 1" --pd "_RTE_ SETA 1"--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\random.s)(0x6306BDC8)(--cpu Cortex-M4 -g --apcs=interwork -I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123--pd "__UVISION_VERSION SETA 534" --pd "_RTE_ SETA 1" --pd "TM4C123GH6PM SETA 1" --pd "_RTE_ SETA 1"--list .\random.lst --xref -o .\random.o --depend .\random.d)
+F (.\Timer0.c)(0x61933C7E)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\timer0.o --omf_browse .\timer0.crf --depend .\timer0.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (.\Timer1.c)(0x61933C7E)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\timer1.o --omf_browse .\timer1.crf --depend .\timer1.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (.\Sound.c)(0x638BB5A2)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\sound.o --omf_browse .\sound.crf --depend .\sound.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+I (Sound.h)(0x638C2C3F)
+I (../inc/DAC.h)(0x63028CCC)
+I (Timer0.h)(0x61933C7E)
+F (.\TExaS.c)(0x63069664)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\texas.o --omf_browse .\texas.crf --depend .\texas.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+I (TExaS.h)(0x61DF0696)
+I (../inc/PLL.h)(0x6303AFE2)
+F (..\inc\ADC.c)(0x6376D896)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\adc.o --omf_browse .\adc.crf --depend .\adc.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (..\inc\../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (..\inc\DAC.c)(0x634F26E5)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\dac.o --omf_browse .\dac.crf --depend .\dac.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (..\inc\../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (..\inc\PLL.c)(0x6303B00E)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\pll.o --omf_browse .\pll.crf --depend .\pll.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (..\inc\../inc/PLL.h)(0x6303AFE2)
+I (..\inc\../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (..\inc\ST7735.c)(0x63886B72)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\st7735.o --omf_browse .\st7735.crf --depend .\st7735.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x5E8EF392)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (..\inc\../inc/StringConversion.h)(0x63065316)
+I (..\inc\../inc/ST7735.h)(0x63065316)
+I (..\inc\../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (..\inc\BusyWait.s)(0x6372FB9B)(--cpu Cortex-M4 -g --apcs=interwork -I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123--pd "__UVISION_VERSION SETA 534" --pd "_RTE_ SETA 1" --pd "TM4C123GH6PM SETA 1" --pd "_RTE_ SETA 1"--list .\busywait.lst --xref -o .\busywait.o --depend .\busywait.d)
+F (..\inc\StringConversion.s)(0x6372FB96)(--cpu Cortex-M4 -g --apcs=interwork -I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123--pd "__UVISION_VERSION SETA 534" --pd "_RTE_ SETA 1" --pd "TM4C123GH6PM SETA 1" --pd "_RTE_ SETA 1"--list .\stringconversion.lst --xref -o .\stringconversion.o --depend .\stringconversion.d)
+F (.\DoubleADC.c)(0x637BB920)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\doubleadc.o --omf_browse .\doubleadc.crf --depend .\doubleadc.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (DoubleADC.h)(0x637BB114)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+F (.\DoubleADC.h)(0x637BB114)()
+F (.\Tetris.c)(0x638E30D2)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\tetris.o --omf_browse .\tetris.crf --depend .\tetris.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+I (../inc/ST7735.h)(0x63065316)
+I (Random.h)(0x5BF4770A)
+I (TExaS.h)(0x61DF0696)
+I (../inc/ADC.h)(0x61DF0696)
+I (Images.h)(0x638E2CEA)
+I (Sound.h)(0x638C2C3F)
+I (Timer1.h)(0x61933C8C)
+I (grid.h)(0x638C2BBC)
+I (Button.h)(0x638E2B72)
+I (Tetris.h)(0x638E30D2)
+I (../inc/DAC.h)(0x63028CCC)
+I (../inc/StringConversion.h)(0x63065316)
+F (.\grid.c)(0x638BB5A2)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\grid.o --omf_browse .\grid.crf --depend .\grid.d)
+F (.\grid.h)(0x638C2BBC)()
+F (.\Button.c)(0x638C2725)(-c --cpu Cortex-M4 -g -O0 --apcs=interwork --split_sections -I .. -I ..\..\.. --C99-I.\RTE\_SpaceInvaders-IC:\Users\arvin\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-IC:\Users\arvin\AppData\Local\Arm\Packs\Keil\TM4C_DFP\1.1.0\Device\Include\TM4C123-D__UVISION_VERSION="534" -D_RTE_ -DTM4C123GH6PM -D_RTE_ -Drvmdk -DPART_LM4F120H5QR-o .\button.o --omf_browse .\button.crf --depend .\button.d)
+I (C:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x5E8EF392)
+I (../inc/tm4c123gh6pm.h)(0x5388C2DA)
+I (Tetris.h)(0x638E30D2)
+F (.\Button.h)(0x638E2B72)()
+F (.\Tetris.h)(0x638E30D2)()

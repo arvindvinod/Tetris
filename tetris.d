@@ -1,0 +1,15 @@
+.\tetris.o: Tetris.c
+.\tetris.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\tetris.o: ../inc/tm4c123gh6pm.h
+.\tetris.o: ../inc/ST7735.h
+.\tetris.o: Random.h
+.\tetris.o: TExaS.h
+.\tetris.o: ../inc/ADC.h
+.\tetris.o: Images.h
+.\tetris.o: Sound.h
+.\tetris.o: Timer1.h
+.\tetris.o: grid.h
+.\tetris.o: Button.h
+.\tetris.o: Tetris.h
+.\tetris.o: ../inc/DAC.h
+.\tetris.o: ../inc/StringConversion.h
